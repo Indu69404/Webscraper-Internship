@@ -29,7 +29,7 @@ Webscraper-Internship/
 
 **⚙️ Setup Instructions**
 1. Clone the repository
-git clone https://github.com/YourUsername/Webscraper-Internship.git
+git clone https://github.com/Indu69404/Webscraper-Internship.git
 cd Webscraper-Internship
 
 2. Create virtual environment
